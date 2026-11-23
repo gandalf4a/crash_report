@@ -11,6 +11,16 @@
         <td>source</td>
     <tr>
         <td ></td>
+        <td >160</td>
+        <td rowspan="1">2026.11.23</td>
+        <td rowspan="1">Mozilla-Spidermonkey</td>
+        <td rowspan="1">UAF</td>
+        <td>https://bugzilla.mozilla.org/show_bug.cgi?id=2096452</td>
+        <td rowspan="1">16411d84d623d34c0625874f9c7539acc78bd474</td>
+        <td rowspan="1">https://github.com/mozilla/firefox</td>
+    </tr>
+    <tr>
+        <td ></td>
         <td >159</td>
         <td rowspan="1">2026.11.6</td>
         <td rowspan="1">aosp</td>
